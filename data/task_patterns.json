@@ -1,0 +1,94 @@
+{
+  "task_types": {
+    "document": {
+      "keywords": ["文档", "word", "docx", "报告", "论文", "文章", "写作", "编辑", "合同", "协议", "说明书"],
+      "patterns": ["写.*报告", "编辑.*文档", "创建.*word", "撰写.*"],
+      "default_skills": ["docx", "pdf"],
+      "complexity_factors": {
+        "high": ["论文", "研究报告", "技术文档"],
+        "medium": ["报告", "总结", "方案"],
+        "low": ["简单", "草稿", "大纲"]
+      }
+    },
+    "presentation": {
+      "keywords": ["ppt", "演示", "幻灯片", "presentation", "演讲", "汇报", "展示", "路演", "pitch"],
+      "patterns": ["做.*ppt", "制作.*演示", "创建.*幻灯片", "准备.*汇报"],
+      "default_skills": ["pptx", "chart-visualization"],
+      "complexity_factors": {
+        "high": ["大型", "重要", "正式", "投资人"],
+        "medium": ["部门", "周会", "月报"],
+        "low": ["简单", "快速", "草稿"]
+      }
+    },
+    "data_analysis": {
+      "keywords": ["数据", "分析", "统计", "excel", "表格", "csv", "数据处理", "数据挖掘"],
+      "patterns": ["分析.*数据", "处理.*表格", "统计.*", "计算.*"],
+      "default_skills": ["xlsx", "data-analysis", "chart-visualization"],
+      "complexity_factors": {
+        "high": ["大数据", "复杂", "机器学习", "预测"],
+        "medium": ["报表", "统计", "分析"],
+        "low": ["简单计算", "汇总", "整理"]
+      }
+    },
+    "visualization": {
+      "keywords": ["图表", "可视化", "画图", "chart", "graph", "plot", "dashboard", "大屏"],
+      "patterns": ["画.*图", "生成.*图表", "创建.*可视化", "制作.*dashboard"],
+      "default_skills": ["chart-visualization", "xlsx"],
+      "complexity_factors": {
+        "high": ["交互式", "实时", "复杂图表"],
+        "medium": ["多图表", "dashboard"],
+        "low": ["简单图表", "单一图表"]
+      }
+    },
+    "research": {
+      "keywords": ["调研", "研究", "搜索", "查找", "信息", "资料", "市场调查", "竞品分析"],
+      "patterns": ["调研.*", "研究.*", "搜索.*", "查找.*信息", "了解.*"],
+      "default_skills": ["WebSearch", "WebFetch", "data-analysis"],
+      "complexity_factors": {
+        "high": ["深度", "全面", "学术", "专业"],
+        "medium": ["一般", "常规"],
+        "low": ["快速", "简单了解"]
+      }
+    },
+    "automation": {
+      "keywords": ["自动", "定时", "周期", "批量", "脚本", "程序", "工具"],
+      "patterns": ["自动.*", "定时.*", "批量.*", "编写.*脚本"],
+      "default_skills": ["Schedule", "Task"],
+      "complexity_factors": {
+        "high": ["复杂流程", "多系统集成", "智能"],
+        "medium": ["定时任务", "批量处理"],
+        "low": ["简单脚本", "单次执行"]
+      }
+    },
+    "web_development": {
+      "keywords": ["网站", "网页", "web", "前端", "后端", "开发", "应用", "app", "小程序"],
+      "patterns": ["开发.*", "搭建.*网站", "创建.*应用", "编写.*程序"],
+      "default_skills": ["browser", "Task"],
+      "complexity_factors": {
+        "high": ["大型系统", "平台", "架构"],
+        "medium": ["网站", "应用", "功能"],
+        "low": ["页面", "简单", "静态"]
+      }
+    },
+    "creative": {
+      "keywords": ["设计", "图片", "图像", "创意", "生成", "ai绘画", "插画"],
+      "patterns": ["设计.*", "生成.*图片", "创建.*图像", "制作.*图"],
+      "default_skills": ["GenerateImage", "pptx"],
+      "complexity_factors": {
+        "high": ["专业", "精细", "艺术"],
+        "medium": ["一般设计", "配图"],
+        "low": ["简单", "示意"]
+      }
+    }
+  },
+  "complexity_indicators": {
+    "high": ["复杂", "大型", "重要", "正式", "专业", "深度", "全面", "详细", "完整", "系统"],
+    "medium": ["一般", "常规", "普通", "标准"],
+    "low": ["简单", "快速", "草稿", "临时", "大概", "粗略"]
+  },
+  "step_estimates": {
+    "high": "8-12",
+    "medium": "5-7",
+    "low": "3-4"
+  }
+}

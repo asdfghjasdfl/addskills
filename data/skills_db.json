@@ -1,0 +1,98 @@
+{
+  "docx": {
+    "name": "docx",
+    "description": "Word文档创建、编辑和分析 - 支持追踪修改、批注、格式保留",
+    "category": "document",
+    "triggers": ["word", "docx", "文档", "报告", "合同", "论文", "文章", "写作", "编辑文档"],
+    "related_tasks": ["document", "writing", "report"],
+    "priority": 1
+  },
+  "pptx": {
+    "name": "pptx",
+    "description": "PowerPoint演示文稿创建和编辑 - 支持从模板创建或从零开始",
+    "category": "presentation",
+    "triggers": ["ppt", "pptx", "演示", "幻灯片", "presentation", "演讲", "汇报", "展示"],
+    "related_tasks": ["presentation", "slide"],
+    "priority": 1
+  },
+  "xlsx": {
+    "name": "xlsx",
+    "description": "Excel表格处理 - 数据分析、公式计算、格式设置、图表创建",
+    "category": "spreadsheet",
+    "triggers": ["excel", "xlsx", "表格", "spreadsheet", "数据表", "csv", "数据处理"],
+    "related_tasks": ["data_analysis", "spreadsheet"],
+    "priority": 1
+  },
+  "pdf": {
+    "name": "pdf",
+    "description": "PDF文档操作 - 文本提取、表单填写、文档创建、合并分割",
+    "category": "document",
+    "triggers": ["pdf", "表单", "填写", "文档转换", "扫描件"],
+    "related_tasks": ["document", "form"],
+    "priority": 2
+  },
+  "data-analysis": {
+    "name": "data-analysis",
+    "description": "数据分析 - 统计分析、数据清洗、透视表、SQL查询",
+    "category": "data",
+    "triggers": ["数据分析", "统计", "分析", "数据挖掘", "透视表", "sql", "查询"],
+    "related_tasks": ["data_analysis", "statistics"],
+    "priority": 1
+  },
+  "chart-visualization": {
+    "name": "chart-visualization",
+    "description": "图表可视化 - 从26种图表类型中选择最佳方案生成数据图表",
+    "category": "visualization",
+    "triggers": ["图表", "可视化", "画图", "chart", "graph", "plot", "数据可视化"],
+    "related_tasks": ["visualization", "data_analysis", "presentation"],
+    "priority": 1
+  },
+  "WebSearch": {
+    "name": "WebSearch",
+    "description": "网络搜索 - 获取实时信息、研究调研、事实核查",
+    "category": "research",
+    "triggers": ["搜索", "查找", "调研", "研究", "查询", "信息", "最新", "新闻"],
+    "related_tasks": ["research", "information_gathering"],
+    "priority": 1
+  },
+  "WebFetch": {
+    "name": "WebFetch",
+    "description": "网页内容获取 - 获取特定URL的详细内容",
+    "category": "research",
+    "triggers": ["网页", "url", "获取内容", "爬取", "提取"],
+    "related_tasks": ["research", "information_gathering"],
+    "priority": 2
+  },
+  "Schedule": {
+    "name": "Schedule",
+    "description": "定时任务管理 - 创建、更新、暂停、删除周期性任务",
+    "category": "automation",
+    "triggers": ["定时", "周期", "自动", "cron", "计划任务", "每天", "每周", "定期"],
+    "related_tasks": ["automation", "scheduling"],
+    "priority": 2
+  },
+  "Task": {
+    "name": "Task",
+    "description": "子任务代理 - 启动专业代理处理复杂多步骤任务",
+    "category": "automation",
+    "triggers": ["代理", "子任务", "并行", "复杂任务", "多步骤"],
+    "related_tasks": ["automation", "complex_task"],
+    "priority": 2
+  },
+  "browser": {
+    "name": "browser",
+    "description": "浏览器自动化 - 网页导航、交互、截图、测试",
+    "category": "web",
+    "triggers": ["浏览器", "网页", "点击", "测试", "截图", "导航", "网站"],
+    "related_tasks": ["web_development", "testing"],
+    "priority": 2
+  },
+  "GenerateImage": {
+    "name": "GenerateImage",
+    "description": "AI图像生成 - 根据文本描述生成图片",
+    "category": "creative",
+    "triggers": ["生成图片", "ai绘画", "图像", "画图", "插画", "设计图"],
+    "related_tasks": ["creative", "design"],
+    "priority": 2
+  }
+}
